@@ -28,8 +28,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-          cache: gradle
-          cache-dependency-path: swapmaster/**/*.gradle*
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
